@@ -8,3 +8,5 @@ The projects are ordered based on when participants added them. Here's an alphab
 - workflow for surface based (e.g. [here](https://www.sciencedirect.com/science/article/pii/S1053811910010086?via%3Dihub) & [here](http://surfing.sourceforge.net/Welcome.html)), leave-one-participant-out cv spatio-temporal searchlights - [Peer Herholz](https://github.com/PeerHerholz)
 
 - LabQA2Go - project for automatic quality assurance - [Christoph Vogelbacher](https://github.com/vogelbac)
+
+- Tools and functions for pre-processing, analysing and visualising EGG/ERP data in R - [José C. G. Alanis](https://github.com/JoseAlanis)
