@@ -9,4 +9,6 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 - LabQA2Go - project for automatic quality assurance - [Christoph Vogelbacher](https://github.com/vogelbac)
 
-- Tools and functions for pre-processing, analysing and visualising EEG/ERP data in R - [José C. G. Alanis](https://github.com/JoseAlanis)
+- Tools and functions for pre-processing, analysing and visualising EEG/ERP data in R - [José C. G. Alanis(https://github.com/JoseAlanis)
+
+- EEG-fMRI-combined measurements: EEG-assisted retrospective motion correction for fMRI - [Benedikt Weiss](https://github.com/weissbe92)
