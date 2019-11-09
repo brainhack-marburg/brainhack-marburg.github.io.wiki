@@ -12,3 +12,5 @@ The projects are ordered based on when participants added them. Here's an alphab
 - Tools and functions for pre-processing, analysing and visualising EEG/ERP data in R - [José C. G. Alanis](https://github.com/JoseAlanis)
 
 - EEG-fMRI-combined measurements: EEG-assisted retrospective motion correction for fMRI - [Benedikt Weiss](https://github.com/weissbe92)
+
+- DeepVisual: EEG-based visual perception predictor - [Stefan Dvoretskii](https://github.com/stefanches7)
