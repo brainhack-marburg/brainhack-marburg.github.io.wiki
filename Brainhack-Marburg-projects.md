@@ -13,4 +13,4 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 - EEG-fMRI-combined measurements: EEG-assisted retrospective motion correction for fMRI - [Benedikt Weiss](https://github.com/weissbe92)
 
-- [DeepVisual: EEG-based visual perception predictor]((https://github.com/stefanches7/DeepVisual) - [Stefan Dvoretskii](https://github.com/stefanches7)
+- [DeepVisual: EEG-based visual perception predictor](https://github.com/stefanches7/DeepVisual) - [Stefan Dvoretskii](https://github.com/stefanches7)
