@@ -3,8 +3,7 @@
 ## Table of contents
 The projects are ordered based on when participants added them. Here's an alphabetical list of them. Make sure to add your own when you update this wiki page.
 
-##
-2020
+### 2020
 - [Python](https://www.python.org/): Einführung in die Datenorganisation, Virtualisierung, Auswertung und Visualisierung - [Peer Herholz](https://github.com/PeerHerholz)
 
 - [Open Brain Consent](https://open-brain-consent.readthedocs.io/en/stable/): Einführung in die Veröffentlichung von Daten im Rahmen der europäischen GDPR - [Peer Herholz](https://github.com/PeerHerholz)
