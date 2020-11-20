@@ -3,7 +3,7 @@
 ## Table of contents
 The projects are ordered based on when participants added them. Here's an alphabetical list of them. Make sure to add your own when you update this wiki page.
 
-###
+##
 2020
 - [Python](https://www.python.org/): Einführung in die Datenorganisation, Virtualisierung, Auswertung und Visualisierung - [Peer Herholz](https://github.com/PeerHerholz)
 
