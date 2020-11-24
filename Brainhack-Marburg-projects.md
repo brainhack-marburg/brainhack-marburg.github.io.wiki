@@ -12,6 +12,8 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 - [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Overview of Open Science Platforms with introduction to [OSF](https://osf.io/) - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
 
+- [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Escape room „closed science“. [Ina Thome](https://www.ukgm.de//ugm_2/deu/umr_psy/umr_psy_team.php?id=7062) & [Christoph Vogelbacher](https://github.com/vogelbac)
+
 ## Previous Projects
 ### 2018
 - [BIDS app](http://bids-apps.neuroimaging.io) for automated [forward modeling using MNE](https://martinos.org/mne/stable/auto_examples/index.html#forward-modeling) - [Malte Gueth](https://github.com/MalteGueth) & [Peer Herholz](https://github.com/PeerHerholz)
