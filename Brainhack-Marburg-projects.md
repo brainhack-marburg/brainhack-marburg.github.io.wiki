@@ -4,13 +4,13 @@
 The projects are ordered based on when participants added them. Here's an alphabetical list of them. Make sure to add your own when you update this wiki page.
 
 ### 2020
-- [Python](https://www.python.org/): Einführung in die Datenorganisation, Virtualisierung, Auswertung und Visualisierung - [Peer Herholz](https://github.com/PeerHerholz)
+- [Python](https://www.python.org/): Einführung in die Datenorganisation, Virtualisierung, Auswertung und Visualisierung. - [Peer Herholz](https://github.com/PeerHerholz)
 
-- [Open Brain Consent](https://open-brain-consent.readthedocs.io/en/stable/): Einführung in die Veröffentlichung von Daten im Rahmen der europäischen GDPR - [Peer Herholz](https://github.com/PeerHerholz)
+- [Open Brain Consent](https://open-brain-consent.readthedocs.io/en/stable/): Einführung in die Veröffentlichung von Daten im Rahmen der europäischen GDPR. - [Peer Herholz](https://github.com/PeerHerholz)
 
-- [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Establishing a Open Science Welcome and Introduction Manual for Neuroscientists at Marburg University - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
+- [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Establishing a Open Science Welcome and Introduction Manual for Neuroscientists at Marburg University. - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
 
-- [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Overview of Open Science Platforms with introduction to [OSF](https://osf.io/) - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
+- [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Overview of Open Science Platforms with introduction to [OSF](https://osf.io/). - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
 
 - [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Escape room „closed science“. [Ina Thome](https://www.ukgm.de//ugm_2/deu/umr_psy/umr_psy_team.php?id=7062) & [Christoph Vogelbacher](https://github.com/vogelbac)
 
