@@ -16,6 +16,8 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 - [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning): Artificial Neural Networks & Machine Learning Algorithms - Introductory remarks. [Thomas S. Hartmann]()
 
+- [](): Artificial neural networks in video feature extraction for advanced early diagnosis of neuro-degenerative diseases. [Thomas S. Hartmann]()
+
 ## Previous Projects
 ### 2018
 - [BIDS app](http://bids-apps.neuroimaging.io) for automated [forward modeling using MNE](https://martinos.org/mne/stable/auto_examples/index.html#forward-modeling) - [Malte Gueth](https://github.com/MalteGueth) & [Peer Herholz](https://github.com/PeerHerholz)
