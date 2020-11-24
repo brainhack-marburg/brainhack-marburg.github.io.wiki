@@ -8,7 +8,9 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 - [Open Brain Consent](https://open-brain-consent.readthedocs.io/en/stable/): Einführung in die Veröffentlichung von Daten im Rahmen der europäischen GDPR - [Peer Herholz](https://github.com/PeerHerholz)
 
-- [ ]():Establishing a Open Science Welcome and Introduction Manual for Neuroscientists at Marburg University - [Lydia Riedl]()
+- [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Establishing a Open Science Welcome and Introduction Manual for Neuroscientists at Marburg University - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
+
+- [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Overview Open Science Platforms with introduction to OSF - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
 
 ## Previous Projects
 ### 2018
