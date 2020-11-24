@@ -8,6 +8,8 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 - [Open Brain Consent](https://open-brain-consent.readthedocs.io/en/stable/): Einführung in die Veröffentlichung von Daten im Rahmen der europäischen GDPR - [Peer Herholz](https://github.com/PeerHerholz)
 
+- [ ]():Establishing a Open Science Welcome and Introduction Manual for Neuroscientists at Marburg University - [Lydia Riedl]()
+
 ## Previous Projects
 ### 2018
 - [BIDS app](http://bids-apps.neuroimaging.io) for automated [forward modeling using MNE](https://martinos.org/mne/stable/auto_examples/index.html#forward-modeling) - [Malte Gueth](https://github.com/MalteGueth) & [Peer Herholz](https://github.com/PeerHerholz)
