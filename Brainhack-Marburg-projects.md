@@ -10,7 +10,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 - [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Establishing a Open Science Welcome and Introduction Manual for Neuroscientists at Marburg University - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
 
-- [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Overview Open Science Platforms with introduction to OSF - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
+- [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Overview of Open Science Platforms with introduction to [OSF](https://osf.io/) - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
 
 ## Previous Projects
 ### 2018
