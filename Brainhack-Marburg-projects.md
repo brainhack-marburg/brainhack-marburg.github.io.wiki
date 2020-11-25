@@ -18,6 +18,8 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 - [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning): Artificial neural networks in video feature extraction for advanced early diagnosis of neuro-degenerative diseases. [Thomas S. Hartmann]()
 
+- [EEG](https://en.wikipedia.org/wiki/Electroencephalography): Using multivariate statistics to analyse electro-encephalography (EEG) data. [José C. García Alanis]()
+
 ## Previous Projects
 ### 2018
 - [BIDS app](http://bids-apps.neuroimaging.io) for automated [forward modeling using MNE](https://martinos.org/mne/stable/auto_examples/index.html#forward-modeling) - [Malte Gueth](https://github.com/MalteGueth) & [Peer Herholz](https://github.com/PeerHerholz)
