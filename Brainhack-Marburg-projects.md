@@ -10,8 +10,6 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 - [Open Brain Consent](https://open-brain-consent.readthedocs.io/en/stable/): Einführung in die Veröffentlichung von Daten im Rahmen der europäischen GDPR. - [Peer Herholz](https://github.com/PeerHerholz)
 
-- [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Establishing an Open Science Welcome and Introduction Manual for Neuroscientists at Marburg University. - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
-
 - [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Overview of Open Science Platforms with introduction to [OSF](https://osf.io/). - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
 
 - [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Escape room „closed science“. [Ina Thome](https://www.ukgm.de//ugm_2/deu/umr_psy/umr_psy_team.php?id=7062) & [Christoph Vogelbacher](https://github.com/vogelbac)
@@ -27,6 +25,8 @@ The projects are ordered based on when participants added them. Here's an alphab
 - [Bibliometrics](https://en.wikipedia.org/wiki/Bibliometrics): Bibliometric Analysis with R. [Mathias Scharinger](https://www.uni-marburg.de/de/fb09/igs/arbeitsgruppen/phonetik/mathias-scharinger)
 
 #### Projects
+
+- [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Establishing an Open Science Welcome and Introduction Manual for Neuroscientists at Marburg University. - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
 
 - [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning): Artificial neural networks in video feature extraction for advanced early diagnosis of neuro-degenerative diseases. [Thomas S. Hartmann]()
 
