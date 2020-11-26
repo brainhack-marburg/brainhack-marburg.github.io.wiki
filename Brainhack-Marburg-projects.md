@@ -3,7 +3,9 @@
 ## Table of contents
 The projects are ordered based on when participants added them. Here's an alphabetical list of them. Make sure to add your own when you update this wiki page.
 
+
 ### 2020
+#### Presentations and Lectures
 - [Python](https://www.python.org/): Einführung in die Datenorganisation, Virtualisierung, Auswertung und Visualisierung. - [Peer Herholz](https://github.com/PeerHerholz)
 
 - [Open Brain Consent](https://open-brain-consent.readthedocs.io/en/stable/): Einführung in die Veröffentlichung von Daten im Rahmen der europäischen GDPR. - [Peer Herholz](https://github.com/PeerHerholz)
@@ -16,8 +18,6 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 - [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning): Artificial Neural Networks & Machine Learning Algorithms - Introductory remarks. [Thomas S. Hartmann]()
 
-- [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning): Artificial neural networks in video feature extraction for advanced early diagnosis of neuro-degenerative diseases. [Thomas S. Hartmann]()
-
 - [EEG](https://en.wikipedia.org/wiki/Electroencephalography): Using multivariate statistics to analyse electro-encephalography (EEG) data. [José C. García Alanis](https://www.researchgate.net/profile/Jose_Garcia_Alanis)
 
 - [Brainhack Proceedings](https://brainhack-proceedings.github.io/): Introduction to a free online publication venue for Brainhack objects, HOPE (Hackathon, Outcomes, Projects and Education) developed and maintained by the community. (Presenters TBA.)
@@ -25,6 +25,11 @@ The projects are ordered based on when participants added them. Here's an alphab
 - [Brain Hack Global](https://brainhack.org/): Neuron Brainhack Paper Initiative. (Presenters TBA.)
 
 - [Bibliometrics](https://en.wikipedia.org/wiki/Bibliometrics): Bibliometric Analysis with R. [Mathias Scharinger](https://www.uni-marburg.de/de/fb09/igs/arbeitsgruppen/phonetik/mathias-scharinger)
+
+#### Projects
+
+- [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning): Artificial neural networks in video feature extraction for advanced early diagnosis of neuro-degenerative diseases. [Thomas S. Hartmann]()
+
 
 ## Previous Projects
 ### 2018
