@@ -6,9 +6,9 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 ### 2020
 #### Presentations and Lectures
-- [Python](https://www.python.org/): Einführung in die Datenorganisation, Virtualisierung, Auswertung und Visualisierung. - [Peer Herholz](https://github.com/PeerHerholz)
+- [Python](https://www.python.org/): Introduction to data organization, virtualisation, analysis and visualisation. - [Peer Herholz](https://github.com/PeerHerholz)
 
-- [Open Brain Consent](https://open-brain-consent.readthedocs.io/en/stable/): Einführung in die Veröffentlichung von Daten im Rahmen der europäischen GDPR. - [Peer Herholz](https://github.com/PeerHerholz)
+- [Open Brain Consent](https://open-brain-consent.readthedocs.io/en/stable/): Open Brain Consent: Introduction to the publiction of data in regards to the European GDPR. - [Peer Herholz](https://github.com/PeerHerholz)
 
 - [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Overview of Open Science Platforms with introduction to [OSF](https://osf.io/). - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
 
