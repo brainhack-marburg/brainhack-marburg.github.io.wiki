@@ -18,7 +18,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 - [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning): Artificial neural networks in video feature extraction for advanced early diagnosis of neuro-degenerative diseases. [Thomas S. Hartmann]()
 
-- [EEG](https://en.wikipedia.org/wiki/Electroencephalography): Using multivariate statistics to analyse electro-encephalography (EEG) data. [José C. García Alanis]()
+- [EEG](https://en.wikipedia.org/wiki/Electroencephalography): Using multivariate statistics to analyse electro-encephalography (EEG) data. [José C. García Alanis](https://www.researchgate.net/profile/Jose_Garcia_Alanis)
 
 - [Brainhack Proceedings](https://brainhack-proceedings.github.io/): Introduction to a free online publication venue for Brainhack objects, HOPE (Hackathon, Outcomes, Projects and Education) developed and maintained by the community. (Presenters TBA.)
 
