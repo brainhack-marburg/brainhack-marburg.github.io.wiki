@@ -28,13 +28,13 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 - [LAB-QA2GO](): Project for automatic quality assurance. - [Christoph Vogelbacher](https://github.com/vogelbac)
 
-- [EEG preprocessing](): . - []()
+- [EEG preprocessing](): Python pipeline for standardized EEG preprocessing. - [José Alanis]()
 
-- [Repositories improvement](): . - []()
+- [Repositories improvement](): Repositories improvement like skplot (facilitating visualization of sklearn outputs) or pycat (translates a few of the plotting and data quality functions from CAT12 to python). - [Johannes Wiesner]()
 
-- [Performing Tractography](): . - []()
+- [Performing Tractography](): Performing tractography on dwi data with dipy (diffusion imaging python toolbox). - [Daniela Hohmann]()
 
-- [Surface-based resting State fMRI analysis](): . - []()
+- [Surface-based resting State fMRI analysis](): Surface-based (connectivity) analyses of resting state fMRI data and spatial clustering of the most positively and negatively correlated vertices on the single-subject level for repeated scans. - [Maximilian Lueckel]()
 
 - [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Establishing an Open Science Welcome and Introduction Manual for Neuroscientists at Marburg University. - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
 
