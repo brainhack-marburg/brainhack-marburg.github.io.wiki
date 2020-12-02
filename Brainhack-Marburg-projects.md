@@ -26,6 +26,16 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 #### Projects
 
+- [LAB-QA2GO](): Project for automatic quality assurance. - [Christoph Vogelbacher](https://github.com/vogelbac)
+
+- [EEG preprocessing](): . - []()
+
+- [Repositories improvement](): . - []()
+
+- [Performing Tractography](): . - []()
+
+- [Surface-based resting State fMRI analysis](): . - []()
+
 - [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Establishing an Open Science Welcome and Introduction Manual for Neuroscientists at Marburg University. - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
 
 - [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning): Artificial neural networks in video feature extraction for advanced early diagnosis of neuro-degenerative diseases. [Thomas S. Hartmann]()
