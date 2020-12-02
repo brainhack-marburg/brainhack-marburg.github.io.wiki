@@ -28,6 +28,8 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 - [LAB-QA2GO](): Project for automatic quality assurance. - [Christoph Vogelbacher](https://github.com/vogelbac)
 
+- [Phonetics](): Online Phonetics lab. - [Mathias Scharinger]()
+
 - [EEG preprocessing](): Python pipeline for standardized EEG preprocessing. - [José Alanis]()
 
 - [Repositories improvement](): Repositories improvement like skplot (facilitating visualization of sklearn outputs) or pycat (translates a few of the plotting and data quality functions from CAT12 to python). - [Johannes Wiesner]()
