@@ -12,35 +12,35 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 - [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Overview of Open Science Platforms with introduction to [OSF](https://osf.io/). - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
 
-- [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Escape room „closed science“. [Ina Thome](https://www.ukgm.de//ugm_2/deu/umr_psy/umr_psy_team.php?id=7062) & [Christoph Vogelbacher](https://github.com/vogelbac)
+- [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Escape room „closed science“. - [Ina Thome](https://www.ukgm.de//ugm_2/deu/umr_psy/umr_psy_team.php?id=7062) & [Christoph Vogelbacher](https://github.com/vogelbac)
 
-- [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning): Artificial Neural Networks & Machine Learning Algorithms - Introductory remarks. [Thomas S. Hartmann]()
+- [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning): Artificial Neural Networks & Machine Learning Algorithms - Introductory remarks. - [Thomas S. Hartmann]()
 
-- [EEG](https://en.wikipedia.org/wiki/Electroencephalography): Using multivariate statistics to analyse electro-encephalography (EEG) data. [José C. García Alanis](https://www.researchgate.net/profile/Jose_Garcia_Alanis)
+- [EEG](https://en.wikipedia.org/wiki/Electroencephalography): Using multivariate statistics to analyse electro-encephalography (EEG) data. - [José C. García Alanis](https://www.researchgate.net/profile/Jose_Garcia_Alanis)
 
 - [Brainhack Proceedings](https://brainhack-proceedings.github.io/): Introduction to a free online publication venue for Brainhack objects, HOPE (Hackathon, Outcomes, Projects and Education) developed and maintained by the community. (Presenters TBA.)
 
 - [Brain Hack Global](https://brainhack.org/): Neuron Brainhack Paper Initiative. (Presenters TBA.)
 
-- [Bibliometrics](https://github.com/matselingua/bibliometrix): Bibliometric Analysis with R. [Mathias Scharinger](https://www.uni-marburg.de/de/fb09/igs/arbeitsgruppen/phonetik/mathias-scharinger)
+- [Bibliometrics](https://github.com/matselingua/bibliometrix): Bibliometric Analysis with R. - [Mathias Scharinger](https://www.uni-marburg.de/de/fb09/igs/arbeitsgruppen/phonetik/mathias-scharinger)
 
 #### Projects
 
-- [LAB-QA2GO](): Project for automatic quality assurance. - [Christoph Vogelbacher](https://github.com/vogelbac)
+- [LAB-QA2GO](https://mattermost.brainhack.org/brainhack/channels/brainhack-marburg_lab-qa2go): Project for automatic quality assurance. - [Christoph Vogelbacher](https://github.com/vogelbac)
 
-- [Phonetics](): Online Phonetics lab. - [Mathias Scharinger]()
+- [Online Phonetics Lab](https://mattermost.brainhack.org/brainhack/channels/brainhack-marburg_online-phonetics): Online Phonetics lab. - [Mathias Scharinger](https://www.uni-marburg.de/de/fb09/igs/arbeitsgruppen/phonetik/mathias-scharinger)
 
-- [EEG preprocessing](): Python pipeline for standardized EEG preprocessing. - [José Alanis]()
+- [EEG preprocessing](https://mattermost.brainhack.org/brainhack/channels/brainhack-marburg_eeg-preprocessing): Python pipeline for standardized EEG preprocessing. - [José Alanis](https://www.researchgate.net/profile/Jose_Garcia_Alanis)
 
-- [Repositories improvement](): Repositories improvement like skplot (facilitating visualization of sklearn outputs) or pycat (translates a few of the plotting and data quality functions from CAT12 to python). - [Johannes Wiesner]()
+- [Repositories improvement](https://mattermost.brainhack.org/brainhack/channels/brainhack-marburg_repositories-improvement): Repositories improvement like skplot (facilitating visualization of sklearn outputs) or pycat (translates a few of the plotting and data quality functions from CAT12 to python). - [Johannes Wiesner]()
 
-- [Performing Tractography](): Performing tractography on dwi data with dipy (diffusion imaging python toolbox). - [Daniela Hohmann]()
+- [Performing Tractography](https://mattermost.brainhack.org/brainhack/channels/brainhack-marburg_performing-tractography): Performing tractography on dwi data with dipy (diffusion imaging python toolbox). - [Daniela Hohmann]()
 
-- [Surface-based resting State fMRI analysis](): Surface-based (connectivity) analyses of resting state fMRI data and spatial clustering of the most positively and negatively correlated vertices on the single-subject level for repeated scans. - [Maximilian Lueckel]()
+- [Surface-based resting State fMRI analysis](https://mattermost.brainhack.org/brainhack/channels/brainhack-marburg_performing-tractography): Surface-based (connectivity) analyses of resting state fMRI data and spatial clustering of the most positively and negatively correlated vertices on the single-subject level for repeated scans. - [Maximilian Lueckel]()
 
-- [Open Science Initiative](https://www.uni-marburg.de/en/mara/institution/academic-groups/working-group-35/arbeitsgruppe-35-open-science-initiative-university-marburg-2018): Establishing an Open Science Welcome and Introduction Manual for Neuroscientists at Marburg University. - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
+- [Open Science Initiative](https://mattermost.brainhack.org/brainhack/channels/brainhack-marburg_welcome_manual): Establishing an Open Science Welcome and Introduction Manual for Neuroscientists at Marburg University. - [Lydia Riedl](https://tnm-lab.com/people/m-a-lydia-riedl/)
 
-- [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning): Artificial neural networks in video feature extraction for advanced early diagnosis of neuro-degenerative diseases. [Thomas S. Hartmann]()
+- [Machine Learning](https://mattermost.brainhack.org/brainhack/channels/brainhack-marburg_early-diagnosis-ai): Artificial neural networks in video feature extraction for advanced early diagnosis of neuro-degenerative diseases. [Thomas S. Hartmann]()
 
 
 ## Previous Projects
