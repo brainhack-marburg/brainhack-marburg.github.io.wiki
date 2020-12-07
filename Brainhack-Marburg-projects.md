@@ -22,7 +22,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 - [Brain Hack Global](https://brainhack.org/): Neuron Brainhack Paper Initiative. (Presenters TBA.)
 
-- [Bibliometrics](https://en.wikipedia.org/wiki/Bibliometrics): Bibliometric Analysis with R. [Mathias Scharinger](https://www.uni-marburg.de/de/fb09/igs/arbeitsgruppen/phonetik/mathias-scharinger)
+- [Bibliometrics](https://github.com/matselingua/bibliometrix): Bibliometric Analysis with R. [Mathias Scharinger](https://www.uni-marburg.de/de/fb09/igs/arbeitsgruppen/phonetik/mathias-scharinger)
 
 #### Projects
 
